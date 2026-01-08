@@ -1,0 +1,7 @@
+a. Langkah-langkah yang saya lakukan adalah mereview, menganalisis, dan mempelajari struktur folder dan desain architecture terlebih dahulu.
+Lalu saya memastikan apakah aplikasi bisa berjalan di device lokal saya. Setelah itu saya harus tahu bussiness flownya dan menganalisisnya terlebih dahulu agar sesuai dengan codes rules yang sudah dibuat
+
+b. Jika saya mengalami kesulitan dan ada kemungkinan meleset dari deadline, Orang pertama yang saya hubungi terlebih dahulu adalah:
+	1. Tech Lead: Karena dia paling tahu soal teknis dan dia bisa menganalisis apakah ada cara yang lebih simple/efisien atau perlu modifikasi pada module tersebut
+	2. Project Manager: Orang yang paling mengetahui semua seluk beluk project lebih mendalam. Dia mengetahui skala prioritas dalam menentukan deadline. Dia orang yang akan menganalisis apakah alasan saya valid atau tidak
+	3. Senior Developer: Orang yang bisa diajak diskusi mengenai perubahan modul yang sudah ada. Dia bisa memberikan masukkan atau saran dalam melakukan development project
